@@ -1,6 +1,14 @@
 # Retail Sales Analytics Platform
 
-[![Quality checks](https://github.com/Bheemeshd/retail-sales-analytics-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Bheemeshd/retail-sales-analytics-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/Bheemeshd/retail-sales-analytics-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Bheemeshd/retail-sales-analytics-platform/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-ready-F2C811?logo=powerbi&logoColor=black) ![Databricks](https://img.shields.io/badge/Databricks-notebooks-FF3621?logo=databricks&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-64748b)
+
+> **⚡ At a glance**
+>
+> **Problem** — Commercial leaders need one trusted view of revenue, margin, stores, customers and campaigns.  
+> **What I built** — A governed SQL semantic layer and KPI marts over six source tables, a Streamlit command center, Power BI-ready extracts and Databricks bronze/silver/gold notebooks.  
+> **Result** — **18,000** orders · **€2.70m** net revenue · **39.7%** gross margin analysed across channels, stores, RFM segments and campaign ROAS.  
+> **Stack** — Python · SQL · SQLite · Plotly · Streamlit · Power BI · Databricks · GitHub Actions  
+> **Run it** — `pip install -r requirements.txt && make pipeline && make dashboard` (details in [Reproduce locally](#reproduce-locally))
 
 An end-to-end commercial analytics product that turns multichannel retail transactions into governed revenue, margin, product, store, customer and campaign insights. It demonstrates the work of a retail data analyst across business framing, data generation, SQL modelling, Python orchestration, dashboarding, quality controls and executive storytelling.
 
@@ -76,7 +84,7 @@ flowchart LR
 ├── data/sample/                  Reviewable sample of every source contract
 ├── data/raw/                     Full reproducible sources generated locally
 ├── data/processed/               Decision marts and executive KPI JSON
-├── docs/                         Brief, architecture, dictionary, method, walkthrough
+├── docs/                         Brief, architecture, dictionary, method, case study
 ├── notebooks/                    Databricks/PySpark medallion deployment adapters
 ├── powerbi/                      Model guide, DAX and versionable extracts
 ├── reports/                      Executive HTML dashboard and written memo
@@ -116,7 +124,7 @@ streamlit run app/streamlit_app.py
 
 The canonical `v_sales_detail` view defines net revenue and gross profit at order-line grain with customer, product, channel, store and campaign context. Every downstream output reconciles to this semantic layer.
 
-`sql/analysis.sql` includes six recruiter-readable analyses: monthly YoY performance, category economics, channel contribution, within-region store ranking, customer value and campaign attribution.
+`sql/analysis.sql` includes six business-readable analyses: monthly YoY performance, category economics, channel contribution, within-region store ranking, customer value and campaign attribution.
 
 ## Power BI and Databricks
 
@@ -140,10 +148,13 @@ The automated checks cover deterministic generation, source/database row-count r
 - [Architecture](docs/architecture.md)
 - [Data dictionary](docs/data_dictionary.md)
 - [Methodology and limitations](docs/methodology.md)
-- [Five-minute recruiter walkthrough](docs/recruiter_walkthrough.md)
 - [Generated executive summary](reports/executive_summary.md)
 - [Power BI implementation guide](powerbi/README.md)
 
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+---
+
+<p align="center">Part of <a href="https://github.com/Bheemeshd">Bheemesh Dhanunjaya’s analytics portfolio</a> · <a href="https://www.linkedin.com/in/bheemeshdhanunjaya">LinkedIn</a></p>
